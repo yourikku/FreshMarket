@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакты FreshMarket - свяжитесь с нами по телефону, email или через форму обратной связи">
+    <title>Контакты - FreshMarket</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="logo-text">FreshMarket</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="about.html" class="nav-link">О нас</a></li>
+                    <li><a href="products.html" class="nav-link">Продукты</a></li>
+                    <li><a href="contact.html" class="nav-link active">Контакты</a></li>
+                    <li><a href="#" class="nav-link cart-link" id="cartBtn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Свяжитесь с нами</h1>
+            <p class="page-subtitle">Мы всегда рады помочь и ответить на ваши вопросы</p>
+        </div>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-info-grid">
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">📞</div>
+                    <h3 class="contact-info-title">Телефон</h3>
+                    <p class="contact-info-text">
+                        <a href="tel:+79001234567">+7 (900) 123-45-67</a><br>
+                        Ежедневно с 8:00 до 22:00
+                    </p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">✉️</div>
+                    <h3 class="contact-info-title">Email</h3>
+                    <p class="contact-info-text">
+                        <a href="/cdn-cgi/l/email-protection#f1989f979eb197839482999c90839a9485df8384"><span class="__cf_email__" data-cfemail="e68f888089a6809483958e8b87948d8392c89493">[email&#160;protected]</span></a><br>
+                        Ответим в течение 24 часов
+                    </p>
+                </div>
+                <div class="contact-info-card">
+                    <div class="contact-info-icon">📍</div>
+                    <h3 class="contact-info-title">Адрес</h3>
+                    <p class="contact-info-text">
+                        г. Москва, ул. Примерная, д. 123<br>
+                        Офис открыт пн-пт 9:00-18:00
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <div class="contact-form-info">
+                    <h2 class="section-title">Отправьте нам сообщение</h2>
+                    <p class="contact-form-desc">Заполните форму ниже, и мы свяжемся с вами в ближайшее время. Мы ценим каждое обращение и стараемся отвечать максимально быстро.</p>
+                    
+                    <div class="contact-benefits">
+                        <div class="contact-benefit">
+                            <div class="benefit-icon">⚡</div>
+                            <div class="benefit-text">
+                                <h4>Быстрый ответ</h4>
+                                <p>Отвечаем в течение 2 часов в рабочее время</p>
+                            </div>
+                        </div>
+                        <div class="contact-benefit">
+                            <div class="benefit-icon">👥</div>
+                            <div class="benefit-text">
+                                <h4>Профессиональная поддержка</h4>
+                                <p>Опытная команда всегда готова помочь</p>
+                            </div>
+                        </div>
+                        <div class="contact-benefit">
+                            <div class="benefit-icon">🔒</div>
+                            <div class="benefit-text">
+                                <h4>Конфиденциальность</h4>
+                                <p>Ваши данные надежно защищены</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Мы в социальных сетях:</h4>
+                        <div class="social-links-large">
+                            <a href="#" class="social-link">
+                                <span class="social-icon">ВК</span>
+                                <span class="social-name">ВКонтакте</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span class="social-icon">TG</span>
+                                <span class="social-name">Telegram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span class="social-icon">IG</span>
+                                <span class="social-name">Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Имя *</label>
+                                <input type="text" id="name" name="name" class="form-input" required placeholder="Введите ваше имя">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Телефон *</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Тема обращения</label>
+                            <select id="subject" name="subject" class="form-input">
+                                <option value="">Выберите тему</option>
+                                <option value="order">Вопрос по заказу</option>
+                                <option value="delivery">Доставка</option>
+                                <option value="quality">Качество продукта</option>
+                                <option value="cooperation">Сотрудничество</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Сообщение *</label>
+                            <textarea id="message" name="message" class="form-textarea" required placeholder="Расскажите, чем мы можем вам помочь..." rows="6"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-checkbox">
+                                <input type="checkbox" name="agreement" required>
+                                <span>Я согласен с <a href="#">политикой конфиденциальности</a> и обработкой персональных данных</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large">
+                            Отправить сообщение
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Спасибо за ваше обращение!</h3>
+                        <p>Мы получили ваше сообщение и свяжемся с вами в ближайшее время.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Как нас найти</h2>
+            <div class="map-placeholder">
+                <div class="map-content">
+                    <div class="map-icon">🗺️</div>
+                    <p class="map-text">г. Москва, ул. Примерная, д. 123</p>
+                    <p class="map-subtext">Здесь могла бы быть интерактивная карта</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ секция -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3 class="faq-question">Как оформить заказ?</h3>
+                    <p class="faq-answer">Добавьте товары в корзину, перейдите к оформлению, заполните данные доставки и выберите способ оплаты. Подтвердите заказ и ожидайте доставку!</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Какие способы оплаты доступны?</h3>
+                    <p class="faq-answer">Мы принимаем оплату картой онлайн, наличными курьеру при получении, а также банковским переводом для корпоративных клиентов.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Сколько времени занимает доставка?</h3>
+                    <p class="faq-answer">Стандартная доставка по городу занимает 2-4 часа. Также доступна срочная доставка за 1-2 часа за дополнительную плату.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">Можно ли вернуть товар?</h3>
+                    <p class="faq-answer">Да, вы можете вернуть товар в течение 24 часов, если он не соответствует качеству или был поврежден при доставке.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">О компании</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#">Наша команда</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнерам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Покупателям</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Как сделать заказ</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li><a href="/cdn-cgi/l/email-protection#721b1c141d32140017011a1f13001917065c0007"><span class="__cf_email__" data-cfemail="1970777f76597f6b7c6a7174786b727c6d376b6c">[email&#160;protected]</span></a></li>
+                        <li><a href="contact.html">Форма обратной связи</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Подписка</h4>
+                    <p class="footer-text">Получайте эксклюзивные предложения</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">→</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" aria-label="Телеграм">TG</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cartModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeCartModal">&times;</button>
+            <h2 class="modal-title">Корзина покупок</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <p>Итог

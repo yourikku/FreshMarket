@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FreshMarket - интернет-магазин свежих и качественных продуктов питания с доставкой на дом">
+    <title>FreshMarket - Магазин продуктов питания</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="logo-text">FreshMarket</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+                    <li><a href="about.html" class="nav-link">О нас</a></li>
+                    <li><a href="products.html" class="nav-link">Продукты</a></li>
+                    <li><a href="contact.html" class="nav-link">Контакты</a></li>
+                    <li><a href="#" class="nav-link cart-link" id="cartBtn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-line">Свежие</span>
+                    <span class="hero-title-line">Продукты</span>
+                    <span class="hero-title-line">Каждый День</span>
+                </h1>
+                <p class="hero-subtitle">Доставка качественных продуктов питания прямо к вашему порогу. Фермерские продукты, органика и деликатесы.</p>
+                <div class="hero-actions">
+                    <a href="products.html" class="btn btn-primary">Смотреть каталог</a>
+                    <a href="#features" class="btn btn-secondary">Узнать больше</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Прокрутите вниз</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="categories" id="features">
+        <div class="container">
+            <h2 class="section-title">Популярные категории</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="fruits">
+                    <div class="category-icon">🍎</div>
+                    <h3 class="category-name">Фрукты и ягоды</h3>
+                    <p class="category-desc">Свежие сезонные фрукты</p>
+                    <a href="products.html#fruits" class="category-link">Смотреть →</a>
+                </div>
+                <div class="category-card" data-category="vegetables">
+                    <div class="category-icon">🥕</div>
+                    <h3 class="category-name">Овощи</h3>
+                    <p class="category-desc">Органические овощи</p>
+                    <a href="products.html#vegetables" class="category-link">Смотреть →</a>
+                </div>
+                <div class="category-card" data-category="dairy">
+                    <div class="category-icon">🥛</div>
+                    <h3 class="category-name">Молочные продукты</h3>
+                    <p class="category-desc">Натуральные молочные изделия</p>
+                    <a href="products.html#dairy" class="category-link">Смотреть →</a>
+                </div>
+                <div class="category-card" data-category="meat">
+                    <div class="category-icon">🥩</div>
+                    <h3 class="category-name">Мясо и птица</h3>
+                    <p class="category-desc">Фермерское мясо высшего качества</p>
+                    <a href="products.html#meat" class="category-link">Смотреть →</a>
+                </div>
+                <div class="category-card" data-category="bakery">
+                    <div class="category-icon">🍞</div>
+                    <h3 class="category-name">Хлебобулочные изделия</h3>
+                    <p class="category-desc">Свежая выпечка каждый день</p>
+                    <a href="products.html#bakery" class="category-link">Смотреть →</a>
+                </div>
+                <div class="category-card" data-category="drinks">
+                    <div class="category-icon">🧃</div>
+                    <h3 class="category-name">Напитки</h3>
+                    <p class="category-desc">Соки, вода и другие напитки</p>
+                    <a href="products.html#drinks" class="category-link">Смотреть →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🚚</div>
+                    <h3 class="feature-title">Быстрая доставка</h3>
+                    <p class="feature-desc">Доставим заказ в течение 2 часов по городу</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <h3 class="feature-title">Гарантия качества</h3>
+                    <p class="feature-desc">Проверяем каждый продукт перед отправкой</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌱</div>
+                    <h3 class="feature-title">Эко-продукты</h3>
+                    <p class="feature-desc">Органические и фермерские продукты</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💳</div>
+                    <h3 class="feature-title">Удобная оплата</h3>
+                    <p class="feature-desc">Оплата картой или наличными при получении</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Специальные предложения -->
+    <section class="special-offers">
+        <div class="container">
+            <h2 class="section-title">Специальные предложения</h2>
+            <div class="offers-grid">
+                <div class="offer-card offer-primary">
+                    <div class="offer-badge">-30%</div>
+                    <h3 class="offer-title">Скидка на фрукты</h3>
+                    <p class="offer-desc">Сезонные фрукты со скидкой до 30%</p>
+                    <a href="products.html" class="offer-btn">Смотреть товары</a>
+                </div>
+                <div class="offer-card offer-secondary">
+                    <div class="offer-badge">Новинка</div>
+                    <h3 class="offer-title">Фермерские продукты</h3>
+                    <p class="offer-desc">Новые позиции от локальных фермеров</p>
+                    <a href="products.html" class="offer-btn">Посмотреть</a>
+                </div>
+                <div class="offer-card offer-accent">
+                    <div class="offer-badge">🎁</div>
+                    <h3 class="offer-title">Подарок к заказу</h3>
+                    <p class="offer-desc">При заказе от 3000₽ - подарок</p>
+                    <a href="products.html" class="offer-btn">Заказать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">О компании</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#">Наша команда</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнерам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Покупателям</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Как сделать заказ</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li><a href="/cdn-cgi/l/email-protection#5a33343c351a3c283f2932373b28313f2e74282f"><span class="__cf_email__" data-cfemail="1b72757d745b7d697e6873767a69707e6f35696e">[email&#160;protected]</span></a></li>
+                        <li><a href="contact.html">Форма обратной связи</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Подписка</h4>
+                    <p class="footer-text">Получайте эксклюзивные предложения</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">→</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" aria-label="Телеграм">TG</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cartModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeCartModal">&times;</button>
+            <h2 class="modal-title">Корзина покупок</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <p>Итого: <span id="totalPrice">0</span> ₽</p>
+                <a href="#" class="btn btn-primary

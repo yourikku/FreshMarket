@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог продуктов питания FreshMarket - свежие фрукты, овощи, мясо, молочные продукты">
+    <title>Каталог продуктов - FreshMarket</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="logo-text">FreshMarket</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="about.html" class="nav-link">О нас</a></li>
+                    <li><a href="products.html" class="nav-link active">Продукты</a></li>
+                    <li><a href="contact.html" class="nav-link">Контакты</a></li>
+                    <li><a href="#" class="nav-link cart-link" id="cartBtn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Каталог продуктов</h1>
+            <p class="page-subtitle">Свежие и качественные продукты питания</p>
+        </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="catalog-section">
+        <div class="container">
+            <div class="catalog-wrapper">
+                <!-- Фильтры -->
+                <aside class="catalog-filters">
+                    <h3 class="filters-title">Фильтры</h3>
+                    
+                    <div class="filter-group">
+                        <h4 class="filter-title">Категории</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="all" checked>
+                                <span>Все категории</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="fruits">
+                                <span>Фрукты и ягоды</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="vegetables">
+                                <span>Овощи</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="dairy">
+                                <span>Молочные продукты</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="meat">
+                                <span>Мясо и птица</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="bakery">
+                                <span>Хлебобулочные</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="drinks">
+                                <span>Напитки</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Цена</h4>
+                        <div class="price-range">
+                            <input type="number" placeholder="От" min="0" id="priceFrom">
+                            <span>—</span>
+                            <input type="number" placeholder="До" min="0" id="priceTo">
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4 class="filter-title">Особенности</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" value="organic">
+                                <span>Органические</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="farm">
+                                <span>Фермерские</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" value="discount">
+                                <span>Со скидкой</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary" id="resetFilters">Сбросить фильтры</button>
+                </aside>
+
+                <!-- Товары -->
+                <div class="catalog-content">
+                    <div class="catalog-toolbar">
+                        <p class="products-count"><span id="productsCount">18</span> товаров</p>
+                        <div class="catalog-sort">
+                            <label for="sortSelect">Сортировка:</label>
+                            <select id="sortSelect">
+                                <option value="default">По умолчанию</option>
+                                <option value="price-asc">Цена: по возрастанию</option>
+                                <option value="price-desc">Цена: по убыванию</option>
+                                <option value="name">По названию</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Товары будут добавлены через JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">О компании</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#">Наша команда</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнерам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Покупателям</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Как сделать заказ</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li><a href="mailto:info@freshmarket.ru">info@freshmarket.ru</a></li>
+                        <li><a href="contact.html">Форма обратной связи</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Подписка</h4>
+                    <p class="footer-text">Получайте эксклюзивные предложения</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">→</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" aria-label="Телеграм">TG</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cartModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeCartModal">&times;</button>
+            <h2 class="modal-title">Корзина покупок</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <p>Итого: <span id="totalPrice">0</span> ₽</p>
+                <a href="#" class="btn btn-primary">Оформить заказ</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>

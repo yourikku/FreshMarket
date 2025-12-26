@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="О компании FreshMarket - наша история, ценности и команда">
+    <title>О нас - FreshMarket</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🌿</span>
+                    <span class="logo-text">FreshMarket</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="about.html" class="nav-link active">О нас</a></li>
+                    <li><a href="products.html" class="nav-link">Продукты</a></li>
+                    <li><a href="contact.html" class="nav-link">Контакты</a></li>
+                    <li><a href="#" class="nav-link cart-link" id="cartBtn">
+                        <span class="cart-icon">🛒</span>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">О нашей компании</h1>
+            <p class="page-subtitle">История, миссия и ценности FreshMarket</p>
+        </div>
+    </section>
+
+    <!-- О компании -->
+    <section class="about-content">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Наша история</h2>
+                    <p>FreshMarket был основан в 2018 году с простой, но амбициозной целью — сделать свежие и качественные продукты питания доступными каждому. Мы начинали как небольшой интернет-магазин с командой из пяти человек и всего тремя фермерами-партнерами.</p>
+                    <p>Сегодня мы гордимся тем, что обслуживаем более 50,000 клиентов ежемесячно, работаем с более чем 200 локальными производителями и фермерами, и доставляем свежие продукты в десятки городов по всей стране.</p>
+                    <p>Наш успех построен на доверии наших клиентов и приверженности качеству. Каждый продукт, который мы предлагаем, тщательно отобран и проверен нашими специалистами.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                        🏪
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Миссия и ценности -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="section-title">Наши ценности</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h3 class="value-title">Качество превыше всего</h3>
+                    <p class="value-desc">Мы работаем только с проверенными поставщиками и тщательно контролируем качество каждого продукта на всех этапах — от фермы до вашего стола.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h3 class="value-title">Поддержка местных производителей</h3>
+                    <p class="value-desc">Мы верим в важность локальной экономики и сотрудничаем с фермерами и производителями из нашего региона, помогая им развивать свой бизнес.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <h3 class="value-title">Ответственность перед планетой</h3>
+                    <p class="value-desc">Мы используем экологичную упаковку, минимизируем пищевые отходы и стремимся к углеродной нейтральности во всех наших операциях.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">💚</div>
+                    <h3 class="value-title">Забота о клиентах</h3>
+                    <p class="value-desc">Ваше удовлетворение — наш приоритет. Мы всегда готовы помочь и делаем все возможное, чтобы каждая покупка была приятной и беззаботной.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Довольных клиентов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Партнеров-поставщиков</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5,000+</div>
+                    <div class="stat-label">Товарных позиций</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">2 часа</div>
+                    <div class="stat-label">Средняя доставка</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Наша команда</h2>
+            <p class="section-subtitle">Профессионалы, увлеченные своим делом</p>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            👨‍💼
+                        </div>
+                    </div>
+                    <h3 class="member-name">Алексей Иванов</h3>
+                    <p class="member-role">Основатель и CEO</p>
+                    <p class="member-bio">15 лет опыта в ритейле и логистике. Создал FreshMarket с мечтой сделать качественные продукты доступными.</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            👩‍💼
+                        </div>
+                    </div>
+                    <h3 class="member-name">Мария Петрова</h3>
+                    <p class="member-role">Директор по качеству</p>
+                    <p class="member-bio">Эксперт в области пищевой безопасности. Отвечает за контроль качества всех поставляемых продуктов.</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-photo">
+                        <div class="photo-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem;">
+                            👨‍🍳
+                        </div>
+                    </div>
+                    <h3 class="member-name">Дмитрий Соколов</h3>
+                    <p class="member-role">Директор по закупкам</p>
+                    <p class="member-bio">Работает напрямую с фермерами и производителями, находя лучшие продукты для наших клиентов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сертификаты и награды -->
+    <section class="achievements-section">
+        <div class="container">
+            <h2 class="section-title">Наши достижения</h2>
+            <div class="achievements-grid">
+                <div class="achievement-item">
+                    <div class="achievement-icon">🏆</div>
+                    <h3 class="achievement-title">Премия "Лучший онлайн-ритейлер 2023"</h3>
+                    <p class="achievement-desc">Национальная премия в области электронной коммерции</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">⭐</div>
+                    <h3 class="achievement-title">Рейтинг 4.8/5</h3>
+                    <p class="achievement-desc">На основе более 15,000 отзывов наших клиентов</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">🌱</div>
+                    <h3 class="achievement-title">Сертификат эко-дружественной компании</h3>
+                    <p class="achievement-desc">За вклад в защиту окружающей среды</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">О компании</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="#">Наша команда</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Партнерам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Покупателям</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Как сделать заказ</a></li>
+                        <li><a href="#">Доставка и оплата</a></li>
+                        <li><a href="#">Возврат товара</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+                        <li><a href="/cdn-cgi/l/email-protection#0b62656d644b6d796e7863666a79606e7f25797e"><span class="__cf_email__" data-cfemail="d7beb9b1b897b1a5b2a4bfbab6a5bcb2a3f9a5a2">[email&#160;protected]</span></a></li>
+                        <li><a href="contact.html">Форма обратной связи</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Подписка</h4>
+                    <p class="footer-text">Получайте эксклюзивные предложения</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">→</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте">ВК</a>
+                        <a href="#" aria-label="Телеграм">TG</a>
+                        <a href="#" aria-label="Instagram">IG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshMarket. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно корзины -->
+    <div class="modal" id="cartModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="closeCartModal">&times;</button>
+            <h2 class="modal-title">Корзина покупок</h2>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-empty">Корзина пуста</p>
+            </div>
+            <div class="cart-total" id="cartTotal" style="display: none;">
+                <p>Итого: <span id="totalPrice">0</span> ₽</p>
+                <a href="#" class="btn btn-primary
